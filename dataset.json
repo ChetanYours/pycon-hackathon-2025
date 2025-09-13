@@ -1,0 +1,47 @@
+{
+  "agents": [
+    {
+      "id": "A1",
+      "name": "Rina",
+      "skills": { "database": 5, "sql": 4 },
+      "availability": true,
+      "current_load": 2,
+      "experience_years": 4
+    },
+    {
+      "id": "A2",
+      "name": "Mohan",
+      "skills": ["network", "linux"],
+      "availability": true,
+      "current_load": 1,
+      "experience_years": 2
+    },
+    {
+      "id": "A3",
+      "name": "Kavya",
+      "skills": ["frontend", "ui", "javascript"],
+      "availability": true,
+      "current_load": 0,
+      "experience_years": 3
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T1",
+      "description": "Database connection error: cannot connect to MySQL on host",
+      "priority": "high",
+      "timestamp": "2025-09-10T12:00:00"
+    },
+    {
+      "id": "T2",
+      "description": "WiFi down for user, unable to connect to network",
+      "timestamp": "2025-09-12T09:30:00"
+    },
+    {
+      "id": "T3",
+      "description": "Frontend UI button not working on Chrome browser",
+      "priority": "medium",
+      "timestamp": "2025-09-12T14:00:00"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "assignments": [
+    {
+      "ticket_id": "T1",
+      "assigned_agent_id": "A1",
+      "rationale": "Assigned to agent Rina (skill_score=0.61, priority=4.06, current_load=2).",
+      "_rationale_struct": {
+        "skill_score": 0.61,
+        "priority_score": 4.06,
+        "availability": true,
+        "current_load": 2,
+        "experience_years": 4.0,
+        "combined_raw": 1.8557
+      }
+    },
+    {
+      "ticket_id": "T3",
+      "assigned_agent_id": "A3",
+      "rationale": "Assigned to agent Kavya (skill_score=0.677, priority=3.019, current_load=0).",
+      "_rationale_struct": {
+        "skill_score": 0.677,
+        "priority_score": 3.019,
+        "availability": true,
+        "current_load": 0,
+        "experience_years": 3.0,
+        "combined_raw": 2.0416
+      }
+    },
+    {
+      "ticket_id": "T2",
+      "assigned_agent_id": "A2",
+      "rationale": "Assigned to agent Mohan (skill_score=0.571, priority=1.022, current_load=1).",
+      "_rationale_struct": {
+        "skill_score": 0.571,
+        "priority_score": 1.022,
+        "availability": true,
+        "current_load": 1,
+        "experience_years": 2.0,
+        "combined_raw": 1.1755
+      }
+    }
+  ],
+  "summary": {
+    "total_tickets": 3,
+    "total_agents": 3,
+    "assignments_per_agent": {
+      "A1": 3,
+      "A2": 2,
+      "A3": 1
+    }
+  }
+}
